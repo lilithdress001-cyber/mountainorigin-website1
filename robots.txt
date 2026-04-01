@@ -1,0 +1,19 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://y0ri75vgx9bk.space.minimaxi.com/sitemap.xml
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: BingBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Anthropic-ai
+Allow: /
